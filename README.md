@@ -170,7 +170,7 @@ php -S localhost:8000
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Autor - Gabriel Bandasz
 
 Desenvolvido como atividade prática da disciplina de **Desenvolvimento Web com PHP**.
 
